@@ -1,0 +1,31 @@
+{
+  "option": "c",
+  "option_name": "Resource Directory",
+  "name": "Neighbor Help Guide",
+  "tagline": "Places and programs that help, in one list.",
+  "intro": "A guide to places and programs that help with something you care about.",
+  "nouns": {
+    "item": "resource",
+    "saved_list": "Shortlist",
+    "number": "openings",
+    "number_one": "opening",
+    "request": "suggestion",
+    "request_button": "Make a suggestion"
+  },
+  "none_word": "No openings",
+  "empty_message": "Your shortlist is empty.",
+  "status_word": "Few openings",
+  "categories": [
+    "Tutoring",
+    "Food",
+    "Wellness",
+    "Work"
+  ],
+  "colors": {
+    "accent": "#a2421f",
+    "surface": "#fbeee6",
+    "text": "#22160f",
+    "background": "#fffaf6"
+  },
+  "source": "Written for this course. Every name in it is made up."
+}

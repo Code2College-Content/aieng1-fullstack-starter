@@ -1,0 +1,31 @@
+{
+  "option": "b",
+  "option_name": "Club Hub",
+  "name": "Robotics Club Hub",
+  "tagline": "Everything our club is up to this month.",
+  "intro": "Your club's events in one place, with a way to sign up.",
+  "nouns": {
+    "item": "event",
+    "saved_list": "My events",
+    "number": "spots left",
+    "number_one": "spot left",
+    "request": "sign up request",
+    "request_button": "Ask to sign up"
+  },
+  "none_word": "Full",
+  "empty_message": "No events yet.",
+  "status_word": "Filling up",
+  "categories": [
+    "Meetings",
+    "Workshops",
+    "Trips",
+    "Socials"
+  ],
+  "colors": {
+    "accent": "#3b4cca",
+    "surface": "#eef0fb",
+    "text": "#15172b",
+    "background": "#fbfbff"
+  },
+  "source": "Written for this course. Every name in it is made up."
+}

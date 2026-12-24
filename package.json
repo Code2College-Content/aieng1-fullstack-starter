@@ -1,0 +1,22 @@
+{
+  "name": "collection-app",
+  "private": true,
+  "type": "module",
+  "workspaces": ["client", "server"],
+  "engines": { "node": ">=22.22.0" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "ready": "node scripts/ready.mjs",
+    "check": "node check/check.mjs",
+    "option": "node scripts/option.mjs",
+    "save": "node scripts/save.mjs",
+    "sql": "node scripts/sql.mjs",
+    "try": "node scripts/try.mjs",
+    "call": "node scripts/call.mjs",
+    "db:reset": "node server/seed.js",
+    "checkpoint": "node scripts/checkpoint.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.0.1"
+  }
+}

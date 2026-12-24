@@ -1,0 +1,12 @@
+{
+  "source": "Written for this course. Every name in it is made up.",
+  "items": [
+    {
+      "id": 1,
+      "name": "Sample product",
+      "blurb": "The starter's one sample record.",
+      "category": "Samples",
+      "amount": 5
+    }
+  ]
+}

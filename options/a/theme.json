@@ -1,0 +1,31 @@
+{
+  "option": "a",
+  "option_name": "Storefront",
+  "name": "Corner Shop",
+  "tagline": "Small things made with care.",
+  "intro": "A small shop for things you'd want to sell.",
+  "nouns": {
+    "item": "product",
+    "saved_list": "Cart",
+    "number": "in stock",
+    "number_one": "in stock",
+    "request": "question",
+    "request_button": "Ask a question"
+  },
+  "none_word": "Sold out",
+  "empty_message": "Your cart is empty.",
+  "status_word": "Almost gone",
+  "categories": [
+    "Stickers",
+    "Prints",
+    "Keychains",
+    "Bags"
+  ],
+  "colors": {
+    "accent": "#2f6f5e",
+    "surface": "#f4efe6",
+    "text": "#1d1d1b",
+    "background": "#fffdf8"
+  },
+  "source": "Written for this course. Every name in it is made up."
+}

@@ -1,0 +1,197 @@
+{
+  "source": "Written for this course. Every name in it is made up.",
+  "edge_records": "7: longest name and blurb. 13: no image. 18: an accent and an apostrophe. 21: amount 0.",
+  "items": [
+    {
+      "id": 1,
+      "name": "After School Homework Room",
+      "blurb": "Quiet tables and volunteers who help with homework.",
+      "category": "Tutoring",
+      "amount": 20,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 2,
+      "name": "Saturday Food Pantry",
+      "blurb": "Free groceries every Saturday morning.",
+      "category": "Food",
+      "amount": 35,
+      "image": "food.svg"
+    },
+    {
+      "id": 3,
+      "name": "Teen Walking Group",
+      "blurb": "A walk around the park twice a week.",
+      "category": "Wellness",
+      "amount": 2,
+      "image": "wellness.svg"
+    },
+    {
+      "id": 4,
+      "name": "Summer Job Board",
+      "blurb": "Short summer jobs posted by neighbors.",
+      "category": "Work",
+      "amount": 12,
+      "image": "work.svg"
+    },
+    {
+      "id": 5,
+      "name": "Math Help Line",
+      "blurb": "Call in and talk through one math problem.",
+      "category": "Tutoring",
+      "amount": 9,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 6,
+      "name": "Community Garden Plots",
+      "blurb": "Grow vegetables in a shared garden.",
+      "category": "Food",
+      "amount": 3,
+      "image": "food.svg"
+    },
+    {
+      "id": 7,
+      "name": "Weekend Tutoring for All School Subjects",
+      "blurb": "Volunteers help with math, science, art, reading and writing every Saturday and Sunday afternoon, and nobody ever needs to sign up before they walk in the door.",
+      "category": "Tutoring",
+      "amount": 8,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 8,
+      "name": "Free Yoga Mornings",
+      "blurb": "Gentle yoga in the rec center on Sundays.",
+      "category": "Wellness",
+      "amount": 15,
+      "image": "wellness.svg"
+    },
+    {
+      "id": 9,
+      "name": "Resume Help Night",
+      "blurb": "Bring a draft and get it read by a volunteer.",
+      "category": "Work",
+      "amount": 6,
+      "image": "work.svg"
+    },
+    {
+      "id": 10,
+      "name": "Reading Buddies",
+      "blurb": "Read with a younger student once a week.",
+      "category": "Tutoring",
+      "amount": 11,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 11,
+      "name": "Soup Night",
+      "blurb": "A warm meal on Wednesday evenings.",
+      "category": "Food",
+      "amount": 40,
+      "image": "food.svg"
+    },
+    {
+      "id": 12,
+      "name": "Quiet Room",
+      "blurb": "A calm room to rest and breathe for a while.",
+      "category": "Wellness",
+      "amount": 1,
+      "image": "wellness.svg"
+    },
+    {
+      "id": 13,
+      "name": "Interview Practice",
+      "blurb": "Practice answering interview questions.",
+      "category": "Work",
+      "amount": 10
+    },
+    {
+      "id": 14,
+      "name": "Library Study Pods",
+      "blurb": "Book a small room for group study.",
+      "category": "Tutoring",
+      "amount": 5,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 15,
+      "name": "Cooking Class for Teens",
+      "blurb": "Learn three easy meals in one class.",
+      "category": "Food",
+      "amount": 7,
+      "image": "food.svg"
+    },
+    {
+      "id": 16,
+      "name": "Bike Repair Workshop",
+      "blurb": "Fix a flat and adjust your brakes.",
+      "category": "Wellness",
+      "amount": 14,
+      "image": "wellness.svg"
+    },
+    {
+      "id": 17,
+      "name": "Volunteer Hours Board",
+      "blurb": "Ways to earn volunteer hours nearby.",
+      "category": "Work",
+      "amount": 25,
+      "image": "work.svg"
+    },
+    {
+      "id": 18,
+      "name": "José's Homework Corner",
+      "blurb": "José's corner table at the rec center, with snacks and help.",
+      "category": "Tutoring",
+      "amount": 4,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 19,
+      "name": "Fresh Fruit Stand",
+      "blurb": "Free fruit after school on Fridays.",
+      "category": "Food",
+      "amount": 30,
+      "image": "food.svg"
+    },
+    {
+      "id": 20,
+      "name": "Sleep Tips Talk",
+      "blurb": "A short talk on getting better sleep.",
+      "category": "Wellness",
+      "amount": 18,
+      "image": "wellness.svg"
+    },
+    {
+      "id": 21,
+      "name": "First Job Workshop",
+      "blurb": "What to bring and what to ask on day one.",
+      "category": "Work",
+      "amount": 0,
+      "image": "work.svg"
+    },
+    {
+      "id": 22,
+      "name": "Science Tutoring",
+      "blurb": "Help with lab reports and science homework.",
+      "category": "Tutoring",
+      "amount": 13,
+      "image": "tutoring.svg"
+    },
+    {
+      "id": 23,
+      "name": "Family Meal Kits",
+      "blurb": "A bag with one dinner's ingredients and a recipe.",
+      "category": "Food",
+      "amount": 22,
+      "image": "food.svg"
+    },
+    {
+      "id": 24,
+      "name": "Stretch Break Club",
+      "blurb": "Ten minutes of stretching at lunch.",
+      "category": "Wellness",
+      "amount": 3,
+      "image": "wellness.svg"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "source": "Written for this course. Every name in it is made up.",
+  "edge_records": "7: longest name and blurb. 13: no image. 18: an accent and an apostrophe. 21: amount 0.",
+  "items": [
+    {
+      "id": 1,
+      "name": "Kickoff Meeting",
+      "blurb": "Meet the team, pick roles and plan the season.",
+      "category": "Meetings",
+      "amount": 30,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 2,
+      "name": "Soldering Basics",
+      "blurb": "Learn to solder two wires and one small board.",
+      "category": "Workshops",
+      "amount": 8,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 3,
+      "name": "Science Fair Visit",
+      "blurb": "A bus trip to a made up science fair downtown.",
+      "category": "Trips",
+      "amount": 2,
+      "image": "trips.svg"
+    },
+    {
+      "id": 4,
+      "name": "Pizza and Board Games",
+      "blurb": "An evening of games after the build week.",
+      "category": "Socials",
+      "amount": 25,
+      "image": "socials.svg"
+    },
+    {
+      "id": 5,
+      "name": "Budget Meeting",
+      "blurb": "Decide what parts to buy with this term's money.",
+      "category": "Meetings",
+      "amount": 12,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 6,
+      "name": "Gear Ratios Workshop",
+      "blurb": "Build a small gearbox and test three ratios.",
+      "category": "Workshops",
+      "amount": 3,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 7,
+      "name": "Beginner Friendly Robot Building Weekend",
+      "blurb": "Two full days of building a small robot from a kit, with older club members helping at every table, then a short race in the school's gym at the end of day two.",
+      "category": "Workshops",
+      "amount": 10,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 8,
+      "name": "Maker Space Trip",
+      "blurb": "Visit a maker space and try the laser cutter.",
+      "category": "Trips",
+      "amount": 6,
+      "image": "trips.svg"
+    },
+    {
+      "id": 9,
+      "name": "Movie Night",
+      "blurb": "A robot movie and snacks in the library.",
+      "category": "Socials",
+      "amount": 40,
+      "image": "socials.svg"
+    },
+    {
+      "id": 10,
+      "name": "Drive Team Tryouts",
+      "blurb": "Try driving the robot through the cones.",
+      "category": "Meetings",
+      "amount": 9,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 11,
+      "name": "Sensor Workshop",
+      "blurb": "Wire a distance sensor and read its numbers.",
+      "category": "Workshops",
+      "amount": 14,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 12,
+      "name": "Robot Rally Trip",
+      "blurb": "A day trip to watch a friendly robot rally.",
+      "category": "Trips",
+      "amount": 1,
+      "image": "trips.svg"
+    },
+    {
+      "id": 13,
+      "name": "Ice Cream Social",
+      "blurb": "Ice cream after the last build day.",
+      "category": "Socials",
+      "amount": 35
+    },
+    {
+      "id": 14,
+      "name": "Safety Meeting",
+      "blurb": "Goggles, tools and the rules of the shop.",
+      "category": "Meetings",
+      "amount": 20,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 15,
+      "name": "Coding the Arm",
+      "blurb": "Write code that moves the arm to three spots.",
+      "category": "Workshops",
+      "amount": 7,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 16,
+      "name": "Factory Tour",
+      "blurb": "A tour of a made up factory that builds bikes.",
+      "category": "Trips",
+      "amount": 11,
+      "image": "trips.svg"
+    },
+    {
+      "id": 17,
+      "name": "Team Photo Day",
+      "blurb": "Wear the club shirt for this year's photo.",
+      "category": "Socials",
+      "amount": 50,
+      "image": "socials.svg"
+    },
+    {
+      "id": 18,
+      "name": "Renée's Bread Night",
+      "blurb": "Renée's family recipe night: bake bread and talk about the build.",
+      "category": "Socials",
+      "amount": 4,
+      "image": "socials.svg"
+    },
+    {
+      "id": 19,
+      "name": "Planning Meeting",
+      "blurb": "Plan the next three weeks of building.",
+      "category": "Meetings",
+      "amount": 15,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 20,
+      "name": "Battery Care Workshop",
+      "blurb": "How to charge, store and test batteries.",
+      "category": "Workshops",
+      "amount": 9,
+      "image": "workshops.svg"
+    },
+    {
+      "id": 21,
+      "name": "Lake Day Trip",
+      "blurb": "A day at a made up lake with a drone demo.",
+      "category": "Trips",
+      "amount": 0,
+      "image": "trips.svg"
+    },
+    {
+      "id": 22,
+      "name": "Awards Night",
+      "blurb": "Hand out the club's own silly awards.",
+      "category": "Socials",
+      "amount": 45,
+      "image": "socials.svg"
+    },
+    {
+      "id": 23,
+      "name": "Wrap Up Meeting",
+      "blurb": "Look back at the season and save the notes.",
+      "category": "Meetings",
+      "amount": 18,
+      "image": "meetings.svg"
+    },
+    {
+      "id": 24,
+      "name": "CAD Workshop",
+      "blurb": "Draw one robot part on the computer.",
+      "category": "Workshops",
+      "amount": 3,
+      "image": "workshops.svg"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "option": "starter",
+  "option_name": "Starter sample",
+  "name": "My product",
+  "tagline": "Pick your option in session 2.",
+  "intro": "The starter's sample. Session 2 swaps in the option you pick.",
+  "nouns": {
+    "item": "product",
+    "saved_list": "Saved",
+    "number": "in stock",
+    "number_one": "in stock",
+    "request": "question",
+    "request_button": "Ask a question"
+  },
+  "none_word": "Sold out",
+  "empty_message": "Nothing saved yet.",
+  "status_word": "Almost gone",
+  "categories": ["Samples"],
+  "colors": {
+    "accent": "#444444",
+    "surface": "#f1f1f1",
+    "text": "#1b1b1b",
+    "background": "#ffffff"
+  },
+  "source": "Written for this course. Every name in it is made up."
+}

@@ -1,0 +1,197 @@
+{
+  "source": "Written for this course. Every name in it is made up.",
+  "edge_records": "7: longest name and blurb. 13: no image. 18: an accent and an apostrophe. 21: amount 0.",
+  "items": [
+    {
+      "id": 1,
+      "name": "Comet Sticker Pack",
+      "blurb": "Six glossy stickers of comets and small planets.",
+      "category": "Stickers",
+      "amount": 18,
+      "image": "stickers.svg"
+    },
+    {
+      "id": 2,
+      "name": "Night Garden Print",
+      "blurb": "A dark blue print of moths over a garden at night.",
+      "category": "Prints",
+      "amount": 7,
+      "image": "prints.svg"
+    },
+    {
+      "id": 3,
+      "name": "Tiny Taco Keychain",
+      "blurb": "A soft keychain shaped like a taco with a smile.",
+      "category": "Keychains",
+      "amount": 2,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 4,
+      "name": "Canvas Market Tote",
+      "blurb": "A wide tote with a long strap and an inside pocket.",
+      "category": "Bags",
+      "amount": 12,
+      "image": "bags.svg"
+    },
+    {
+      "id": 5,
+      "name": "Rainy Day Stickers",
+      "blurb": "Umbrellas, puddles and boots on matte paper.",
+      "category": "Stickers",
+      "amount": 25,
+      "image": "stickers.svg"
+    },
+    {
+      "id": 6,
+      "name": "Mountain Line Print",
+      "blurb": "One thin line that draws three mountains.",
+      "category": "Prints",
+      "amount": 3,
+      "image": "prints.svg"
+    },
+    {
+      "id": 7,
+      "name": "Hand Painted Wooden Keychain Collections",
+      "blurb": "Each keychain in this set is cut from a scrap of wood, sanded smooth, painted by hand in bright colors and sealed so the paint stays bright for years and years.",
+      "category": "Keychains",
+      "amount": 9,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 8,
+      "name": "Pocket Sling Bag",
+      "blurb": "A small bag that sits on your hip with two zips.",
+      "category": "Bags",
+      "amount": 5,
+      "image": "bags.svg"
+    },
+    {
+      "id": 9,
+      "name": "Pixel Cat Stickers",
+      "blurb": "Eight cats drawn in tiny squares.",
+      "category": "Stickers",
+      "amount": 30,
+      "image": "stickers.svg"
+    },
+    {
+      "id": 10,
+      "name": "City Map Print",
+      "blurb": "A made up city drawn as a map with a river.",
+      "category": "Prints",
+      "amount": 11,
+      "image": "prints.svg"
+    },
+    {
+      "id": 11,
+      "name": "Glow Star Keychain",
+      "blurb": "A star that glows a little after dark.",
+      "category": "Keychains",
+      "amount": 14,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 12,
+      "name": "Fold Flat Backpack",
+      "blurb": "A light backpack that folds into its own pocket.",
+      "category": "Bags",
+      "amount": 1,
+      "image": "bags.svg"
+    },
+    {
+      "id": 13,
+      "name": "Retro Robot Stickers",
+      "blurb": "Five friendly robots with round heads.",
+      "category": "Stickers",
+      "amount": 22
+    },
+    {
+      "id": 14,
+      "name": "Ocean Wave Print",
+      "blurb": "Big curling waves in three shades of green.",
+      "category": "Prints",
+      "amount": 6,
+      "image": "prints.svg"
+    },
+    {
+      "id": 15,
+      "name": "Bike Bell Keychain",
+      "blurb": "A keychain shaped like a bell that really rings.",
+      "category": "Keychains",
+      "amount": 8,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 16,
+      "name": "Lunch Cooler Bag",
+      "blurb": "Keeps a lunch cool with a soft lining.",
+      "category": "Bags",
+      "amount": 10,
+      "image": "bags.svg"
+    },
+    {
+      "id": 17,
+      "name": "Planet Name Stickers",
+      "blurb": "Planets with silly names written under them.",
+      "category": "Stickers",
+      "amount": 16,
+      "image": "stickers.svg"
+    },
+    {
+      "id": 18,
+      "name": "Zoë's Lemon Charm",
+      "blurb": "A lemon slice charm that started as a sketch in Zoë's notebook.",
+      "category": "Keychains",
+      "amount": 4,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 19,
+      "name": "Sunflower Field Print",
+      "blurb": "Rows of sunflowers under a pale sky.",
+      "category": "Prints",
+      "amount": 9,
+      "image": "prints.svg"
+    },
+    {
+      "id": 20,
+      "name": "Quilted Pencil Bag",
+      "blurb": "A pencil bag with a quilted cover and one zip.",
+      "category": "Bags",
+      "amount": 20,
+      "image": "bags.svg"
+    },
+    {
+      "id": 21,
+      "name": "Moon Phase Stickers",
+      "blurb": "Eight stickers, one for each phase of the moon.",
+      "category": "Stickers",
+      "amount": 0,
+      "image": "stickers.svg"
+    },
+    {
+      "id": 22,
+      "name": "Desert Bloom Print",
+      "blurb": "Cactus flowers in pink and orange.",
+      "category": "Prints",
+      "amount": 13,
+      "image": "prints.svg"
+    },
+    {
+      "id": 23,
+      "name": "Mini Sneaker Keychain",
+      "blurb": "A tiny sneaker with real laces.",
+      "category": "Keychains",
+      "amount": 17,
+      "image": "keychains.svg"
+    },
+    {
+      "id": 24,
+      "name": "Weekend Duffel Bag",
+      "blurb": "A roomy bag for two days away.",
+      "category": "Bags",
+      "amount": 3,
+      "image": "bags.svg"
+    }
+  ]
+}
