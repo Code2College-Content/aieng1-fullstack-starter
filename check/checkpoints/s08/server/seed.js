@@ -93,7 +93,7 @@ if (process.argv[1] && path.resolve(process.argv[1]).toLowerCase() === fileURLTo
   const ifNeeded = process.argv.includes("--if-needed");
   const running = apiIsRunning(dbPath);
   if (running && ifNeeded) process.exit(0);
-  if (running) {
+  if (running || (!ifNeeded && apiIsRunning(path.join(path.dirname(dbPath), "dev")))) {
     console.log("Your app is running, so the database wasn't reset.");
     console.log("Stop the app with Ctrl+C in its terminal, run npm run db:reset again, then npm run dev.");
     process.exit(1);
